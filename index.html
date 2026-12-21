@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170b10">
+  <title>A Christmas Surprise for My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Christmas surprise home"><span>✦</span> A LITTLE CHRISTMAS MAGIC</a>
+    <span class="top-note">Made with love <b>♥</b></span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow"><span></span> A SEASON OF LOVE & WONDER <span></span></div>
+      <div class="ornament" aria-hidden="true">✧</div>
+      <h1>A little magic<br><em>just for you.</em></h1>
+      <p class="intro">This Christmas, I wanted to give you something that comes straight from my heart.</p>
+
+      <form class="name-form" id="nameForm">
+        <label for="herName">First, tell me your beautiful name</label>
+        <div class="name-entry">
+          <input id="herName" name="herName" type="text" maxlength="35" placeholder="Enter your name…" autocomplete="given-name" required>
+          <button type="submit" aria-label="Open your surprise">Open <span>↗</span></button>
+        </div>
+        <small>Your own little Christmas surprise is waiting.</small>
+      </form>
+      <div class="scroll-cue"><span></span> A SURPRISE IS WAITING BELOW</div>
+    </section>
+
+    <section class="reveal-section hidden" id="surprise" aria-live="polite">
+      <div class="section-kicker">TO MY DEAREST <span>♥</span></div>
+      <h2 id="personalGreeting">Merry Christmas, My Love.</h2>
+      <p class="letter">To <strong id="nameInLetter">you</strong>,</p>
+      <p class="letter-copy">May your Christmas be wrapped in warmth, filled with laughter, and touched by all the little things that make you smile. You make ordinary moments feel special, and having you in my life is a gift I never want to take for granted.</p>
+      <p class="letter-copy">I hope this season reminds you how precious you are, how deeply you are appreciated, and how much happiness you bring into my world. If I could place one wish beneath the Christmas tree, it would be for more beautiful memories with you.</p>
+      <p class="signature">Forever yours <span>❤️</span></p>
+      <div class="divider"><span>✦</span></div>
+    </section>
+
+    <section class="gift-section hidden" id="giftSection">
+      <div class="section-kicker">ONE MORE LITTLE THING</div>
+      <h2>I saved you <em>something.</em></h2>
+      <p class="gift-hint">Tap the gift. I hope it makes you smile.</p>
+      <button class="gift-button" id="giftButton" aria-label="Open your Christmas gift">
+        <span class="gift-bow"></span>
+        <span class="gift-lid"></span>
+        <span class="gift-box"><i></i></span>
+        <span class="gift-sparkle sparkle-one">✦</span>
+        <span class="gift-sparkle sparkle-two">✧</span>
+      </button>
+      <div class="gift-message hidden" id="giftMessage">
+        <div class="tiny-star">✦</div>
+        <h3>My favourite gift<br>is having you in my life.</h3>
+        <p>No ribbon could ever make a gift as beautiful as the joy you bring. Here's to a Christmas full of love, and to many more moments worth remembering together.</p>
+        <span class="final-heart">♥</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer hidden" id="footer">
+    <div>✧</div>
+    <p>With all my love, this Christmas and always.</p>
+    <span>MADE JUST FOR YOU · <b>♥</b></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
